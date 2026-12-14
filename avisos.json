@@ -1,14 +1,23 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "urgentDeadlines": [
     {
       "severity": "warn",
-      "badge": "Corregido: sigue abierta",
+      "badge": "Cierra 31 de diciembre",
       "scope": "Pais Vasco",
-      "title": "EVE: la ayuda a auditorias energeticas en pyme (industrial y de servicios) sigue abierta, no cerrada",
+      "title": "EVE: la ayuda a auditorias energeticas en pyme (industrial y de servicios) cierra el 31 de diciembre",
       "description": "El plazo para solicitar la ayuda del EVE a auditorias energeticas integrales en pymes industriales y del sector terciario de Euskadi finaliza el 31 de diciembre de 2026, o antes si se agota el presupuesto destinado al programa.",
       "sourceLabel": "BOPV - Resolucion del EVE de 7 de julio de 2026",
       "sourceUrl": "https://www.euskadi.eus/bopv2/datos/2026/07/2603269a.pdf"
+    },
+    {
+      "severity": "warn",
+      "badge": "Convocatoria abierta",
+      "scope": "Pais Vasco",
+      "title": "Eguzki Hotz: 80 millones de euros para autoconsumo y climatizacion renovable",
+      "description": "El Ente Vasco de la Energia (EVE) mantiene abierto el programa Eguzki Hotz, con una dotacion total de 80 millones de euros (60 millones para generacion y autoconsumo renovable, 20 millones para electrificacion de climatizacion con renovables). La ayuda se calcula por modulos segun la potencia instalada, con un limite maximo del 65% del coste subvencionable. El plazo permanece abierto hasta agotar el presupuesto, con fecha limite maxima el 29 de septiembre de 2028.",
+      "sourceLabel": "BOPV - Resolucion de 23 de octubre de 2026 del EVE",
+      "sourceUrl": "https://www.euskadi.eus/bopv2/datos/2026/11/2604653a.pdf"
     },
     {
       "severity": "crit",
