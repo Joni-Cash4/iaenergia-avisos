@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "urgentDeadlines": [
     {
       "severity": "warn",
@@ -15,7 +15,7 @@
       "badge": "Convocatoria abierta",
       "scope": "Pais Vasco",
       "title": "Eguzki Hotz: 80 millones de euros para autoconsumo y climatizacion renovable",
-      "description": "El Ente Vasco de la Energia (EVE) mantiene abierto el programa Eguzki Hotz, con una dotacion total de 80 millones de euros (60 millones para generacion y autoconsumo renovable, 20 millones para electrificacion de climatizacion con renovables). La ayuda se calcula por modulos segun la potencia instalada, con un limite maximo del 65% del coste subvencionable. El plazo permanece abierto hasta agotar el presupuesto, con fecha limite maxima el 29 de septiembre de 2028.",
+      "description": "El Ente Vasco de la Energia (EVE) mantiene abierto el programa Eguzki Hotz, con una dotacion total de 80 millones de euros (60 millones para generacion y autoconsumo renovable, 20 millones para electrificacion de climatizacion con renovables). El plazo permanece abierto hasta agotar el presupuesto, con fecha limite maxima el 29 de septiembre de 2028.",
       "sourceLabel": "BOPV - Resolucion de 23 de octubre de 2026 del EVE",
       "sourceUrl": "https://www.euskadi.eus/bopv2/datos/2026/11/2604653a.pdf"
     },
