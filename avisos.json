@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-18",
   "urgentDeadlines": [
     {
       "severity": "warn",
@@ -7,7 +7,7 @@
       "scope": "Pais Vasco",
       "title": "EVE: la ayuda a auditorias energeticas en pyme (industrial y de servicios) cierra el 31 de diciembre",
       "description": "El plazo para solicitar la ayuda del EVE a auditorias energeticas integrales en pymes industriales y del sector terciario de Euskadi finaliza el 31 de diciembre de 2026, o antes si se agota el presupuesto destinado al programa.",
-      "sourceLabel": "BOPV - Resolucion del EVE de 7 de julio de 2026",
+      "sourceLabel": "BOPV - Resolucion de 7 de julio de 2026 del EVE",
       "sourceUrl": "https://www.euskadi.eus/bopv2/datos/2026/07/2603269a.pdf"
     },
     {
