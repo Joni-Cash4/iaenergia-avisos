@@ -1,6 +1,15 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-21",
   "urgentDeadlines": [
+    {
+      "severity": "crit",
+      "badge": "Plazo 31 de diciembre",
+      "scope": "Estatal",
+      "title": "Plan Auto+: el plazo para solicitar la ayuda al vehiculo electrico cierra el 31 de diciembre",
+      "description": "El Plan Auto+, ayuda a la compra de vehiculos electricos y electrificados, cierra el 31 de diciembre de 2026 a las 14:00h. Las ayudas se conceden por orden de solicitud hasta agotar el presupuesto de cada linea (350 millones de euros para particulares; 42 millones para empresas y 8 millones para autonomos), lo que ocurra antes. Presentar la solicitud cerca de la fecha limite no garantiza recibir la ayuda si el presupuesto de la linea correspondiente se agota antes.",
+      "sourceLabel": "La Moncloa - Programa Auto+",
+      "sourceUrl": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/industria-turismo/paginas/2026/plan-auto-plus-requisitos.aspx"
+    },
     {
       "severity": "warn",
       "badge": "Cierra 31 de diciembre",
@@ -18,15 +27,6 @@
       "description": "El Ente Vasco de la Energia (EVE) mantiene abierto el programa Eguzki Hotz, con una dotacion total de 80 millones de euros (60 millones para generacion y autoconsumo renovable, 20 millones para electrificacion de climatizacion con renovables). La ayuda se calcula por modulos segun la potencia instalada, con un limite maximo del 65% del coste subvencionable. El plazo permanece abierto hasta agotar el presupuesto, con fecha limite maxima el 29 de septiembre de 2028.",
       "sourceLabel": "BOPV - Resolucion de 23 de octubre de 2026 del EVE",
       "sourceUrl": "https://www.euskadi.eus/bopv2/datos/2026/11/2604653a.pdf"
-    },
-    {
-      "severity": "crit",
-      "badge": "Plazo 31 de diciembre",
-      "scope": "Estatal",
-      "title": "Plan Auto+: el plazo para solicitar la ayuda al vehiculo electrico cierra el 31 de diciembre",
-      "description": "El Plan Auto+, ayuda a la compra de vehiculos electricos y electrificados, cierra el 31 de diciembre de 2026 a las 14:00h. Las ayudas se conceden por orden de solicitud hasta agotar el presupuesto de cada linea (350 millones de euros para particulares; 42 millones para empresas y 8 millones para autonomos), lo que ocurra antes. Presentar la solicitud cerca de la fecha limite no garantiza recibir la ayuda si el presupuesto de la linea correspondiente se agota antes.",
-      "sourceLabel": "La Moncloa - Programa Auto+",
-      "sourceUrl": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/industria-turismo/paginas/2026/plan-auto-plus-requisitos.aspx"
     }
   ]
 }
